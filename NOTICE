@@ -1,0 +1,18 @@
+BT Relay
+Copyright (C) 2026 Mirer-1352 and BT Relay contributors
+SPDX-License-Identifier: GPL-3.0-only
+
+BT Relay is free software. You can redistribute it and/or modify it under
+the terms of version 3 of the GNU General Public License as published by
+the Free Software Foundation. This program is distributed without any
+warranty. See LICENSE for the full terms.
+
+Source code and release tags: https://github.com/Mirer-1352/BT-Relay
+A release vX.Y.Z corresponds to the APK with version name X.Y.Z.
+
+Third-party software retains its own terms. Kotlin, kotlinx.coroutines,
+AndroidX, Compose, Material 3, and the Gradle wrapper are distributed
+under the Apache License 2.0. See licenses/Apache-2.0.txt in the source
+or assets/Apache-2.0.txt in the app. The Bouncy Castle provider includes
+its license in META-INF/LICENSE.md in the APK. The Xposed API is a
+compile-only dependency. No Xposed runtime is bundled.

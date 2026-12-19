@@ -1,0 +1,3 @@
+-keep class com.blelay.hook.HookEntry { *; }
+-keep class com.blelay.hook.** { *; }
+-dontwarn de.robv.android.xposed.**
